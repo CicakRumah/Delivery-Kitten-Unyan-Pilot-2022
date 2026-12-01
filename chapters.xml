@@ -1,0 +1,64 @@
+﻿<?xml version="1.0"?>
+<!-- <!DOCTYPE Chapters SYSTEM "matroskachapters.dtd"> -->
+<Chapters>
+  <EditionEntry>
+    <EditionUID>5891504931740230276</EditionUID>
+    <ChapterAtom>
+      <ChapterTimeStart>00:00:00.000000000</ChapterTimeStart>
+      <ChapterDisplay>
+        <ChapterString>Avant</ChapterString>
+        <ChapterLanguage>eng</ChapterLanguage>
+        <ChapLanguageIETF>en</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>Pembuka</ChapterString>
+        <ChapterLanguage>ind</ChapterLanguage>
+        <ChapLanguageIETF>id</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>アバン</ChapterString>
+        <ChapterLanguage>jpn</ChapterLanguage>
+        <ChapLanguageIETF>ja</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterUID>15052071902820800908</ChapterUID>
+    </ChapterAtom>
+    <ChapterAtom>
+      <ChapterTimeStart>00:00:07.500000000</ChapterTimeStart>
+      <ChapterDisplay>
+        <ChapterString>Episode</ChapterString>
+        <ChapterLanguage>eng</ChapterLanguage>
+        <ChapLanguageIETF>en</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>Episode</ChapterString>
+        <ChapterLanguage>ind</ChapterLanguage>
+        <ChapLanguageIETF>id</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>エピソード</ChapterString>
+        <ChapterLanguage>jpn</ChapterLanguage>
+        <ChapLanguageIETF>ja</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterUID>13476699381803048740</ChapterUID>
+    </ChapterAtom>
+    <ChapterAtom>
+      <ChapterTimeStart>00:06:21.542000000</ChapterTimeStart>
+      <ChapterDisplay>
+        <ChapterString>Ending: "ぼく、うーにゃん" by 海田ゆかり</ChapterString>
+        <ChapterLanguage>eng</ChapterLanguage>
+        <ChapLanguageIETF>en</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>Penutup: "ぼく、うーにゃん" oleh 海田ゆかり</ChapterString>
+        <ChapterLanguage>ind</ChapterLanguage>
+        <ChapLanguageIETF>id</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>EDテーマ：「ぼく、うーにゃん」（海田ゆかり）</ChapterString>
+        <ChapterLanguage>jpn</ChapterLanguage>
+        <ChapLanguageIETF>ja</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterUID>15194338861983176965</ChapterUID>
+    </ChapterAtom>
+  </EditionEntry>
+</Chapters>
